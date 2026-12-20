@@ -16,7 +16,7 @@ I build developer tools, coding agents, and AI workflows that I use every day.
 | Project | What it does |
 | --- | --- |
 | [**studyboard**](https://github.com/Yaphet2015/studyboard) | Local-first AI learning canvas for macOS: concept maps, ask with selected context, export to Markdown / PNG |
-| [**Representer**](https://github.com/Yaphet2015/Representer) | Open-source Chrome extension: AI page summary, mind-map outline & chat (BYOK) |
+| [**Representer**](https://representer.yaphet.me) | Open-source Chrome extension: AI page summary, mind-map outline & chat (BYOK) · [GitHub](https://github.com/Yaphet2015/Representer) |
 | [**ya-skills**](https://github.com/Yaphet2015/ya-skills) | Reusable agent skills + `yk` CLI for Claude Code / Codex |
 | [**Prokcy**](https://github.com/Yaphet2015/Prokcy) | Cross-platform HTTP/HTTPS/WebSocket debugging proxy GUI (Electron + React) |
 
